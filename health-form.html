@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Patient health form — Tona Hospital Ltd</title>
+    <meta
+      name="description"
+      content="Complete the Tona Hospital Ltdpatient health form once and it follows you into appointments, doctor advice and antenatal care."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  <meta name="theme-color" content="#f8f9f4" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Tona Hospital" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+  <script src="js/theme.js"></script>
+  </head>
+  <body data-page="health-form">
+    <header id="site-header"></header>
+
+    <main>
+      <section class="wrap page-header">
+        <p class="eyebrow">Patient health form</p>
+        <h1>Tell us once. We carry it everywhere.</h1>
+        <p class="lede">
+          This form takes about five minutes. It covers your details, medical history and current
+          complaint, and it is the same record used for appointments and antenatal care.
+        </p>
+      </section>
+
+      <section class="wrap section">
+        <div class="form">
+          <form data-form="health" novalidate>
+            <fieldset>
+              <legend>1. Your details</legend>
+              <div class="form-grid two">
+                <div class="field">
+                  <label for="full_name">Full name</label>
+                  <input id="full_name" name="full_name" required />
+                </div>
+                <div class="field">
+                  <label for="phone">Phone number</label>
+                  <input id="phone" name="phone" type="tel" required />
+                </div>
+                <div class="field">
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" />
+                </div>
+                <div class="field">
+                  <label for="dob">Date of birth</label>
+                  <input id="dob" name="date_of_birth" type="date" />
+                </div>
+                <div class="field">
+                  <label for="gender">Gender</label>
+                  <select id="gender" name="gender">
+                    <option value="">Prefer not to say</option>
+                    <option>Female</option>
+                    <option>Male</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="marital_status">Marital status</label>
+                  <select id="marital_status" name="marital_status">
+                    <option value="">Not specified</option>
+                    <option>Single</option>
+                    <option>Married</option>
+                    <option>Widowed</option>
+                    <option>Divorced</option>
+                  </select>
+                </div>
+                <div class="field span-2">
+                  <label for="address">Home address</label>
+                  <input id="address" name="address" placeholder="Street, area, town" />
+                </div>
+                <div class="field">
+                  <label for="occupation">Occupation</label>
+                  <input id="occupation" name="occupation" />
+                </div>
+                <div class="field">
+                  <label for="blood_group">Blood group</label>
+                  <select id="blood_group" name="blood_group">
+                    <option value="">Unknown</option>
+                    <option>O+</option>
+                    <option>O−</option>
+                    <option>A+</option>
+                    <option>A−</option>
+                    <option>B+</option>
+                    <option>B−</option>
+                    <option>AB+</option>
+                    <option>AB−</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="genotype">Genotype</label>
+                  <select id="genotype" name="genotype">
+                    <option value="">Unknown</option>
+                    <option>AA</option>
+                    <option>AS</option>
+                    <option>SS</option>
+                    <option>AC</option>
+                  </select>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset style="margin-top: 34px">
+              <legend>2. Medical history</legend>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="allergies">Allergies</label>
+                  <input id="allergies" name="allergies" placeholder="Drugs, food, plasters — or 'none known'" />
+                </div>
+                <div class="field">
+                  <label for="current_medications">Current medications</label>
+                  <input id="current_medications" name="current_medications" placeholder="Include herbal remedies" />
+                </div>
+                <div class="field">
+                  <label for="existing_conditions">Existing conditions</label>
+                  <textarea
+                    id="existing_conditions"
+                    name="existing_conditions"
+                    rows="3"
+                    placeholder="e.g. Hypertension since 2019, asthma"
+                  ></textarea>
+                </div>
+                <div class="field">
+                  <label for="previous_surgeries">Previous surgeries</label>
+                  <textarea id="previous_surgeries" name="previous_surgeries" rows="2"></textarea>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset style="margin-top: 34px">
+              <legend>3. What brings you in</legend>
+              <div class="form-grid two">
+                <div class="field span-2">
+                  <label for="symptoms">Main complaint / symptoms</label>
+                  <textarea id="symptoms" name="symptoms" rows="3" required></textarea>
+                </div>
+                <div class="field">
+                  <label for="symptom_duration">How long have you had this?</label>
+                  <input id="symptom_duration" name="symptom_duration" placeholder="e.g. 3 days" />
+                </div>
+                <div class="field">
+                  <label for="pain_level">Pain level (0 – 10)</label>
+                  <input id="pain_level" name="pain_level" type="number" min="0" max="10" value="0" />
+                </div>
+                <div class="field">
+                  <label for="preferred_department">Preferred department</label>
+                  <select id="preferred_department" name="preferred_department">
+                    <option value="">Not sure — advise me</option>
+                    <option>Clinical &amp; Patient Care</option>
+                    <option>Health Care Centre (Sick Bay)</option>
+                    <option>Dentistry</option>
+                    <option>Eye Care Clinic</option>
+                    <option>Maternity Care</option>
+                    <option>Antenatal &amp; Postnatal</option>
+                    <option>Surgical Centre</option>
+                    <option>Physiotherapy &amp; Rehabilitation</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="emergency_contact_name">Emergency contact name</label>
+                  <input id="emergency_contact_name" name="emergency_contact_name" />
+                </div>
+                <div class="field">
+                  <label for="emergency_contact_phone">Emergency contact phone</label>
+                  <input id="emergency_contact_phone" name="emergency_contact_phone" type="tel" />
+                </div>
+                <div class="field span-2">
+                  <label class="checkbox-field">
+                    <input type="checkbox" name="consent" required />
+                    <span>
+                      I confirm the information above is accurate and I consent to Tona Hospital Ltdholding it in my patient record for the purpose of my care.
+                    </span>
+                  </label>
+                </div>
+              </div>
+            </fieldset>
+
+            <button class="btn btn-primary btn-block" type="submit" style="margin-top: 26px">
+              Submit health form
+            </button>
+            <p class="form-note">Your details are used only for your care.</p>
+          </form>
+
+          <div class="success" data-success hidden>
+            <span class="success-icon">✓</span>
+            <h2>Health form submitted.</h2>
+            <p>
+              Thank you, <strong data-success-name>your details are recorded</strong>. Your record is
+              ready — you can now request an appointment and the doctor will read your form before
+              you arrive.
+            </p>
+            <div class="hero-actions" style="margin-top: 22px">
+              <a class="btn btn-primary" href="appointments.html">Book an appointment</a>
+              <a class="btn btn-outline" href="doctors.html" style="color: var(--ink); border-color: var(--border)">
+                Find a doctor
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+    <script src="js/layout.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Antenatal registration — Tona Hospital Ltd</title>
+  <meta name="description"
+    content="Register for the Tona Hospital Ltdantenatal programme: clinic days on Tuesday and Thursday, with a midwife assigned for the whole journey." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <meta name="theme-color" content="#f8f9f4" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Tona Hospital" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+  <script src="js/theme.js"></script>
+</head>
+
+<body data-page="antenatal">
+  <header id="site-header"></header>
+
+  <main>
+    <section class="wrap page-header">
+      <p class="eyebrow">Antenatal &amp; postnatal</p>
+      <h1>A guided path from first visit to first steps.</h1>
+      <p class="lede">
+        Register once and a midwife is assigned to you for the whole journey. Clinic days are
+        Tuesday and Thursday, 9:00am – 3:00pm.
+      </p>
+    </section>
+
+    <section class="wrap section">
+      <div class="split" style="align-items: start">
+        <div class="form">
+          <form data-form="antenatal" novalidate>
+            <h2 style="font-size: 24px">Register for antenatal care</h2>
+            <div class="form-grid two" style="margin-top: 20px">
+              <div class="field">
+                <label for="full_name">Full name *</label>
+                <input id="full_name" name="full_name" required />
+              </div>
+              <div class="field">
+                <label for="phone">Phone number *</label>
+                <input id="phone" name="phone" type="tel" required />
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" />
+              </div>
+              <div class="field">
+                <label for="age">Age</label>
+                <input id="age" name="age" type="number" min="12" max="60" />
+              </div>
+              <div class="field span-2">
+                <label for="address">Home address</label>
+                <input id="address" name="address" />
+              </div>
+              <div class="field">
+                <label for="lmp-date">First day of last period</label>
+                <input id="lmp-date" name="lmp_date" type="date" />
+                <p class="hint">We use this to estimate your due date.</p>
+              </div>
+              <div class="field">
+                <label for="weeks-pregnant">Weeks pregnant</label>
+                <input id="weeks-pregnant" name="weeks_pregnant" type="number" min="0" max="45" required />
+              </div>
+              <div class="field">
+                <label for="edd-date">Expected delivery date</label>
+                <input id="edd-date" name="expected_delivery_date" type="date" readonly />
+              </div>
+              <div class="field">
+                <label for="preferred_clinic_day">Preferred clinic day</label>
+                <select id="preferred_clinic_day" name="preferred_clinic_day">
+                  <option>Tuesday</option>
+                  <option>Thursday</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="gravida">Number of pregnancies</label>
+                <input id="gravida" name="gravida" type="number" min="1" value="1" />
+              </div>
+              <div class="field">
+                <label for="para">Number of births</label>
+                <input id="para" name="para" type="number" min="0" value="0" />
+              </div>
+              <div class="field span-2">
+                <label for="previous_complications">Previous complications</label>
+                <textarea id="previous_complications" name="previous_complications" rows="2"
+                  placeholder="e.g. caesarean section in 2021, high blood pressure"></textarea>
+              </div>
+              <div class="field">
+                <label for="blood_group">Blood group</label>
+                <select id="blood_group" name="blood_group">
+                  <option value="">Unknown</option>
+                  <option>O+</option>
+                  <option>O−</option>
+                  <option>A+</option>
+                  <option>A−</option>
+                  <option>B+</option>
+                  <option>B−</option>
+                  <option>AB+</option>
+                  <option>AB−</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="genotype">Genotype</label>
+                <select id="genotype" name="genotype">
+                  <option value="">Unknown</option>
+                  <option>AA</option>
+                  <option>AS</option>
+                  <option>SS</option>
+                  <option>AC</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="emergency_contact_name">Emergency contact name</label>
+                <input id="emergency_contact_name" name="emergency_contact_name" />
+              </div>
+              <div class="field">
+                <label for="emergency_contact_phone">Emergency contact phone</label>
+                <input id="emergency_contact_phone" name="emergency_contact_phone" type="tel" />
+              </div>
+              <div class="field span-2">
+                <label class="checkbox-field">
+                  <input type="checkbox" name="consent" required />
+                  <span>
+                    I consent to Tona Hospital Ltdkeeping my antenatal details in my patient
+                    record and contacting me about clinic appointments.
+                  </span>
+                </label>
+              </div>
+            </div>
+            <button class="btn btn-primary btn-block" type="submit" style="margin-top: 20px">
+              Register for antenatal care
+            </button>
+          </form>
+
+          <div class="success" data-success hidden>
+            <span class="success-icon">✓</span>
+            <h2>Registration received.</h2>
+            <p>
+              Thank you, <strong data-success-name>you are registered</strong>. A midwife will
+              contact you to confirm your first clinic day. Please bring your ID and any previous
+              scan results.
+            </p>
+            <button class="btn btn-outline" type="button" data-reset
+              style="margin-top: 22px; color: var(--ink); border-color: var(--border)">
+              Register another mother
+            </button>
+          </div>
+        </div>
+
+        <aside>
+          <div class="media" style="border-radius: 18px">
+            <img src="assets/midwife-patient.jpg" alt="A midwife with a mother in the Tona Hospital Ltdmaternity block"
+              style="aspect-ratio: 4 / 3" />
+          </div>
+          <div class="card" style="margin-top: 18px">
+            <p class="eyebrow">Your care journey</p>
+            <ol class="steps" style="margin-top: 18px">
+              <li class="step">
+                <span class="step-num teal">1</span>
+                <div>
+                  <h3>Register online</h3>
+                  <p>Your details go straight into your patient record.</p>
+                </div>
+              </li>
+              <li class="step">
+                <span class="step-num teal">2</span>
+                <div>
+                  <h3>First clinic visit</h3>
+                  <p>Tuesday or Thursday — bloods, blood pressure and a full check.</p>
+                </div>
+              </li>
+              <li class="step">
+                <span class="step-num teal">3</span>
+                <div>
+                  <h3>Scans and supplements</h3>
+                  <p>Scheduled ultrasound scans and iron, folate and malaria prevention.</p>
+                </div>
+              </li>
+              <li class="step">
+                <span class="step-num teal">4</span>
+                <div>
+                  <h3>Birth classes</h3>
+                  <p>Nutrition, labour preparation and what to pack for the ward.</p>
+                </div>
+              </li>
+              <li class="step">
+                <span class="step-num teal">5</span>
+                <div>
+                  <h3>Delivery and postnatal review</h3>
+                  <p>Delivery in the maternity block, with follow-up for mother and baby.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="js/layout.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

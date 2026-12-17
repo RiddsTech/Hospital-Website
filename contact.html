@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact us — Tona Hospital Limited</title>
+  <meta name="description"
+    content="Contact Tona Hospital Limited: 2, Ighodalo Street, Oregbeni, Off Agbor Road, Benin City. Reception, emergency line, email and clinic hours." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <meta name="theme-color" content="#f8f9f4" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Tona Hospital" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+  <script src="js/theme.js"></script>
+</head>
+
+<body data-page="contact">
+  <header id="site-header"></header>
+
+  <main>
+    <section class="wrap page-header">
+      <p class="eyebrow">Contact us</p>
+      <h1>One number for reception. One for emergencies.</h1>
+      <p class="lede">
+        Send a message and the patient support team will reply during clinic hours. For anything
+        urgent, call the emergency line instead of writing.
+      </p>
+    </section>
+
+    <section class="wrap section">
+      <div class="split" style="align-items: start">
+        <div class="contact-list">
+          <p>
+            <span>Address</span>
+            Tona Hospital Limited<br />2, Ighodalo Street, Oregbeni, Off Agbor Road,
+            Benin City, Edo State, Nigeria.
+          </p>
+          <p>
+            <span>Reception</span>
+            <a href="tel:+2349051696626">+234 905 169 6626</a>
+          </p>
+          <p>
+            <span>Emergency · 24 hours</span>
+            <a href="tel:+2349051696626">+234 905 169 6626</a>
+          </p>
+          <p>
+            <span>Email</span>
+            <a href="mailto:tonahospital84@gmail.com">tonahospital84@gmail.com</a>
+          </p>
+          <p>
+            <span>Careers &amp; training</span>
+            <a href="mailto:tonahospital84@gmail.com">tonahospital84@gmail.com</a>
+          </p>
+          <p>
+            <span>Opening hours</span>
+            Emergency Centre and Sick Bay open 24 hours. Outpatient clinics Monday to Saturday,
+            8:00am – 6:00pm.
+          </p>
+          <p>
+            <span>Online services</span>
+            <a href="health-form.html">Complete your health form</a><br />
+            <a href="appointments.html">Book an appointment</a><br />
+            <a href="antenatal.html">Register for antenatal care</a>
+          </p>
+        </div>
+
+        <div class="form">
+          <form data-form="contact" novalidate>
+            <h2 style="font-size: 24px">Send us a message</h2>
+            <p class="small muted" style="margin-top: 8px">
+              We reply to enquiries within one working day.
+            </p>
+            <div class="form-grid" style="margin-top: 20px">
+              <div class="field">
+                <label for="name">Your name</label>
+                <input id="name" name="name" required />
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required />
+              </div>
+              <div class="field">
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" type="tel" />
+              </div>
+              <div class="field">
+                <label for="subject">Subject</label>
+                <select id="subject" name="subject">
+                  <option>General enquiry</option>
+                  <option>Appointment question</option>
+                  <option>Billing &amp; insurance</option>
+                  <option>Medical records</option>
+                  <option>Feedback or complaint</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+              </div>
+            </div>
+            <button class="btn btn-primary btn-block" type="submit" style="margin-top: 20px">
+              Send message
+            </button>
+            <p class="form-note">Please do not send sensitive clinical details by email.</p>
+          </form>
+
+          <div class="success" data-success hidden>
+            <span class="success-icon">✓</span>
+            <h2>Message received.</h2>
+            <p>
+              Thank you — patient support will reply to your message during clinic hours. If your
+              matter is urgent, call +234 905 169 6626.
+            </p>
+            <button class="btn btn-outline" type="button" data-reset
+              style="margin-top: 22px; color: var(--ink); border-color: var(--border)">
+              Send another message
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="js/layout.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

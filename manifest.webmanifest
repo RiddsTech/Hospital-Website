@@ -1,0 +1,33 @@
+{
+  "name": "Tona Hospital Limited",
+  "short_name": "Tona Hospital",
+  "description": "Twelve clinical departments, a 24-hour emergency unit and one shared patient record at Tona Hospital Limited, Benin City.",
+  "lang": "en",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8f9f4",
+  "theme_color": "#1a1c1e",
+  "categories": ["health", "medical"],
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

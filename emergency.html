@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Emergency centre — Tona Hospital Ltd</title>
+  <meta name="description"
+    content="The Tona Hospital Ltdemergency centre is open 24 hours. Call ahead, use the red entrance, and triage starts on arrival." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <meta name="theme-color" content="#f8f9f4" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Tona Hospital" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+  <script src="js/theme.js"></script>
+</head>
+
+<body data-page="emergency">
+  <header id="site-header"></header>
+
+  <main>
+    <section class="band band-emergency" style="border-radius: 0; padding-block: 56px">
+      <div class="wrap">
+        <p class="eyebrow">Emergency centre · open 24 hours</p>
+        <h1 style="margin-top: 14px; color: #fff; font-size: clamp(30px, 5vw, 46px); max-width: 760px">
+          Come in now. We will sort the paperwork once you are safe.
+        </h1>
+        <p style="margin-top: 18px; max-width: 620px">
+          Emergency admissions skip appointments, queueing and pre-payment. Triage and
+          stabilisation start the moment you arrive.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-danger-white" href="tel:+2349051696626">Call +234 905 169 6626</a>
+          <span class="btn btn-outline" style="cursor: default">
+            Emergency entrance: right of the main gate
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section">
+      <div class="split">
+        <div>
+          <p class="eyebrow">What happens next</p>
+          <h2>Four steps, in this order.</h2>
+          <ol class="steps">
+            <li class="step">
+              <span class="step-num">1</span>
+              <div>
+                <h3>Call while you travel</h3>
+                <p>
+                  Ring the emergency line so triage can prepare the bay and, if needed, a theatre
+                  team.
+                </p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step-num">2</span>
+              <div>
+                <h3>Come to the red entrance</h3>
+                <p>
+                  The emergency driveway is marked in red on the right of the main gate. Do not
+                  queue at reception.
+                </p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step-num">3</span>
+              <div>
+                <h3>Triage first, paperwork after</h3>
+                <p>
+                  A nurse assesses you on arrival. Registration, insurance and payment are
+                  completed once you are stable.
+                </p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step-num">4</span>
+              <div>
+                <h3>Admission is arranged by staff</h3>
+                <p>
+                  If you need a bed, the team allocates a room from the live bed list and your
+                  family is told where to find you.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div>
+          <div class="form" id="alert-panel">
+            <form data-form="emergency" novalidate>
+              <p class="eyebrow">Cut the queue</p>
+              <h2 style="margin-top: 10px; font-size: 24px">Tell triage you are on the way.</h2>
+              <p class="small muted" style="margin-top: 8px">
+                No health form needed. Four details are enough for the team to prepare.
+              </p>
+              <div class="form-grid" style="margin-top: 20px">
+                <div class="field">
+                  <label for="patient_name">Patient name</label>
+                  <input id="patient_name" name="patient_name" required placeholder="Who is the emergency for?" />
+                </div>
+                <div class="field">
+                  <label for="phone">Phone number</label>
+                  <input id="phone" name="phone" type="tel" required placeholder="So we can call you back" />
+                </div>
+                <div class="field">
+                  <label for="condition">What has happened?</label>
+                  <textarea id="condition" name="condition" rows="3"
+                    placeholder="e.g. Road accident, heavy bleeding, difficulty breathing"></textarea>
+                </div>
+                <div class="field">
+                  <label for="location">Where are you now?</label>
+                  <input id="location" name="location" placeholder="Area or landmark" />
+                </div>
+              </div>
+              <button class="btn btn-emergency btn-block" type="submit" style="margin-top: 20px">
+                Alert the emergency team
+              </button>
+              <p class="form-note">If this is life-threatening, call +234 905 169 6626 first.</p>
+            </form>
+
+            <div class="success" data-success hidden>
+              <span class="success-icon">✓</span>
+              <h2>The alert is with triage.</h2>
+              <p>
+                We have logged an emergency arrival for
+                <strong data-success-name>this patient</strong>. Come in through the emergency
+                entrance now. If the condition changes, call +234 905 169 6626.
+              </p>
+              <button class="btn btn-outline" type="button" data-reset
+                style="margin-top: 22px; color: var(--ink); border-color: var(--border)">
+                Log another emergency arrival
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section">
+      <div class="card">
+        <p class="eyebrow" style="color: var(--muted)">Departments that receive emergencies</p>
+        <div class="dept-services" style="margin-top: 14px">
+          <span class="tag">Emergency &amp; Trauma Unit</span>
+          <span class="tag">Surgical Centre</span>
+          <span class="tag">Maternity Care</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="js/layout.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
